@@ -1,18 +1,18 @@
-* [Home](Home)
-* [Introduction](Introduction)
-* [Getting Started](Getting-Started)
+* **[Home](Home)**
+* **[Introduction](Introduction)**
+* **[Getting Started](Getting-Started)**
+  * [Setup](Setup)
   * [Installation](Installation)
-  * [Configuration](Configuration)
   * [Troubleshooting](Troubleshooting)
-* [Features](Features)
+* **[Features](Features)**
   * [Camera Modes](Camera-Modes)
   * [Video Recording](Video-Recording)
   * [Image Capture](Image-Capture)
-* [Usage](Usage)
+* **[Usage](Usage)**
   * [Basic Commands](Basic-Commands)
   * [Advanced Usage](Advanced-Usage)
-* [Development](Development)
-  * [API Reference](API-Reference)
+* **[Development](Development)**
+  * [BETA Program](Beta-Program)
   * [Contributing](Contributing)
-* [FAQ](FAQ)
-* [License](License)
+* **[FAQ](FAQ)**
+* **[License](License)**
