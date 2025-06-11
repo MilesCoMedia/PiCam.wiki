@@ -8,7 +8,9 @@ Any information was considered factually correct at the time of this page's crea
 
 **Copyright © 2025 PiCam Technologies**
 
-> [PiCam Connect GitHub Repository](https://github.com/YourRepository)
+> [PiCam Connect GitHub Repository](https://github.com/Tys0nat0r01/PiCam-Connect)
+> [PiCam GitHub Repository](https://github.com/MilesCoMedia/PiCam)
+
 
 
 
