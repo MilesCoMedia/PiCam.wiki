@@ -6,11 +6,10 @@ Text content is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/lic
 
 Any information was considered factually correct at the time of this page's creation. Some information may be inaccurate or incorrect today.
 
-**Copyright © 2025 PiCam Technologies**
-
-> [PiCam Connect GitHub Repository](https://github.com/Tys0nat0r01/PiCam-Connect)
-
+**Copyright © 2025 PiCam, Miles Co Media**
 > [PiCam GitHub Repository](https://github.com/MilesCoMedia/PiCam)
+> 
+> [MilesCoMedia GitHub](https://github.com/MilesCoMedia)
 
 
 
