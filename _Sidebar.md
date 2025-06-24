@@ -1,4 +1,4 @@
-<img width="310" alt="Wiki-2" src="https://github.com/user-attachments/assets/5fa8b1b2-16ec-4fa5-8817-88fd7c21fc51" />
+<img width="300" alt="Wiki-2" src="https://github.com/MilesCoMedia/PiCam/blob/fbe640fc1a126e3e2510d982d8a982fefeb84d3e/View-6.png" />
 
 * **[Home](Home)**
 * **[Introduction](Introduction)**
