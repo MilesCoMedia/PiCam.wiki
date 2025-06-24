@@ -14,6 +14,6 @@
    * [Contributing](Contributing)
 * **[FAQs](FAQs)**
 * **[Resources](Additional-Resources)**
-   * **[Licenses](License)**
-      * **[Third-Party Licenses](3rd-Party-Licenses)**
-      * **[Open-Source Licence](PiCam-Open-Licenses)**
+   * [Licenses](License)
+      * [Third-Party Licenses](3rd-Party-Licenses)
+      * [Open-Source Licence](PiCam-Open-Licenses)
