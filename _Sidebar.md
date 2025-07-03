@@ -11,6 +11,7 @@
    * [Troubleshooting](Troubleshooting)
 * **[Development](Development)**
    * [BETA Program](Beta-Program)
+   * [Research](Research)
    * [Contributing](Contributing)
 * **[FAQs](FAQs)**
 * **[Resources](Additional-Resources)**
